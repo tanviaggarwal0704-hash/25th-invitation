@@ -1,0 +1,6 @@
+{
+  "name": "Silver Jubilee Invitation",
+  "description": "An ultra-premium, cinematic interactive web invitation for the 25th Wedding Anniversary of Ashok & Mamta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
