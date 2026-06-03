@@ -19,4 +19,5 @@ export default defineConfig(() => {
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
   };
+  base: process.env.VITE_BASE_PATH || "/25th-invitation"
 });
